@@ -53,8 +53,7 @@ Construo APIs prontas pra produção com **Java, Spring Boot, PostgreSQL e Docke
   <!-- LinkedIn: trocar SEU-USUARIO e descomentar
   <a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=161b22&color=161b22" alt="LinkedIn"></a>
   -->
-  <a href="https://x.com/Pv_rochaa"><img src="https://img.shields.io/badge/X-161b22?style=for-the-badge&logo=x&logoColor=FFFFFF&labelColor=161b22&color=161b22" alt="X"></a>
-  <a href="https://www.rochaacorporation.com"><img src="https://img.shields.io/badge/rochaacorporation.com-161b22?style=for-the-badge&logo=vercel&logoColor=FFFFFF&labelColor=161b22&color=161b22" alt="rochaacorporation.com"></a>
+  <a href="mailto:pvrochabraz@gmail.com"><img src="https://img.shields.io/badge/pvrochabraz%40gmail.com-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=161b22&color=161b22" alt="pvrochabraz@gmail.com"></a>
 </p>
 
 ## 💻 Tech Stack
