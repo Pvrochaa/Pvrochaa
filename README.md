@@ -50,7 +50,7 @@ Construo APIs prontas pra produção com **Java, Spring Boot, PostgreSQL e Docke
 
 <p align="center">
   <a href="https://github.com/Pvrochaa"><img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=161b22&color=161b22" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/paulo-victor-da-rocha-braz/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=161b22&color=161b22" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/paulo-victor-da-rocha-braz/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzBBNjZDMiIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEyIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTJ6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6Ii8%2BPC9zdmc%2B&labelColor=161b22&color=161b22" alt="LinkedIn"></a>
   <a href="mailto:pvrochabraz@gmail.com"><img src="https://img.shields.io/badge/pvrochabraz%40gmail.com-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=161b22&color=161b22" alt="pvrochabraz@gmail.com"></a>
 </p>
 
