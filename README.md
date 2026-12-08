@@ -50,9 +50,7 @@ Construo APIs prontas pra produção com **Java, Spring Boot, PostgreSQL e Docke
 
 <p align="center">
   <a href="https://github.com/Pvrochaa"><img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=161b22&color=161b22" alt="GitHub"></a>
-  <!-- LinkedIn: trocar SEU-USUARIO e descomentar
-  <a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=161b22&color=161b22" alt="LinkedIn"></a>
-  -->
+  <a href="https://www.linkedin.com/in/paulo-victor-da-rocha-braz/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=161b22&color=161b22" alt="LinkedIn"></a>
   <a href="mailto:pvrochabraz@gmail.com"><img src="https://img.shields.io/badge/pvrochabraz%40gmail.com-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=161b22&color=161b22" alt="pvrochabraz@gmail.com"></a>
 </p>
 
