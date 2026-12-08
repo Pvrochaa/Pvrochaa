@@ -18,7 +18,10 @@
 
 ## 🚀 Sobre mim
 
-<img src="assets/about.png" align="right" width="260" alt="Forma 3D em wireframe">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/about-light.png">
+  <img src="assets/about.png" align="right" width="260" alt="Forma 3D em wireframe">
+</picture>
 
 Sou o **Paulo Victor**, estudante de **Análise e Desenvolvimento de Sistemas** no Rio de Janeiro, com base em **desenvolvimento back-end**.
 
