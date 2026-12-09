@@ -23,7 +23,7 @@
   <img src="assets/about.png" align="right" width="260" alt="Forma 3D em wireframe">
 </picture>
 
-Sou o **Paulo Victor**, estudante de **Análise e Desenvolvimento de Sistemas** no Rio de Janeiro. **Python** é minha principal linguagem: faço automações, APIs e pipelines de dados com testes automatizados. Também tenho noções de Java e Spring Boot.
+Sou o **Paulo Victor**, estudante de **Análise e Desenvolvimento de Sistemas** no Rio de Janeiro. **Python** é minha principal linguagem: faço automações, APIs e pipelines de dados com testes automatizados.
 
 🛰️ **Nova órbita:** estou direcionando minha carreira para **Segurança da Informação**, estudando redes, Linux e segurança de aplicações web, e usando Python para automatizar tarefas e criar ferramentas de segurança.
 
@@ -71,12 +71,9 @@ Sou o **Paulo Victor**, estudante de **Análise e Desenvolvimento de Sistemas** 
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-161b22?style=for-the-badge&logo=openjdk&logoColor=F89820&labelColor=161b22&color=161b22" alt="Java">
-  <img src="https://img.shields.io/badge/Spring%20Boot-161b22?style=for-the-badge&logo=springboot&logoColor=6DB33F&labelColor=161b22&color=161b22" alt="Spring Boot">
   <img src="https://img.shields.io/badge/Node.js-161b22?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E&labelColor=161b22&color=161b22" alt="Node.js">
   <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=for-the-badge&logo=postgresql&logoColor=6B93EB&labelColor=161b22&color=161b22" alt="PostgreSQL">
   <img src="https://img.shields.io/badge/Docker-161b22?style=for-the-badge&logo=docker&logoColor=2496ED&labelColor=161b22&color=161b22" alt="Docker">
-  <img src="https://img.shields.io/badge/Maven-161b22?style=for-the-badge&logo=apachemaven&logoColor=C71A36&labelColor=161b22&color=161b22" alt="Maven">
   <br><sub>back-end</sub>
 </p>
 
@@ -160,6 +157,6 @@ Sou o **Paulo Victor**, estudante de **Análise e Desenvolvimento de Sistemas** 
 
 ## 🌎 In English
 
-Systems Analysis and Development student from Rio de Janeiro, Brazil, working mainly in **Python**: automation, APIs and data pipelines with automated tests. I also have basic knowledge of Java and Spring Boot.
+Systems Analysis and Development student from Rio de Janeiro, Brazil, working mainly in **Python**: automation, APIs and data pipelines with automated tests.
 
 I'm now focusing my career on **Information Security (Cyber Security)**, studying networking, Linux and web application security, and using Python to automate tasks and build security tools. **Open to internship and junior roles in security, AppSec or Python development.**
