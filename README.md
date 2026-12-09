@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Paulo Victor · Back-end Developer → Data Engineering · planeta em wireframe" width="100%">
+  <img src="assets/banner.png" alt="Paulo Victor · Back-end Developer → Data Engineering · lua com a sombra do Batman" width="100%">
 </p>
 
 <h1 align="center">Olá, eu sou o Paulo Victor 👨‍🚀</h1>
