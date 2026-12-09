@@ -90,11 +90,26 @@ Construo APIs prontas pra produção com **Java, Spring Boot, PostgreSQL e Docke
 ## 📂 Projetos
 
 <p align="center">
+  <a href="https://github.com/Pvrochaa/pipeline-economia-br"><img src="assets/card-pipeline.png" width="100%" alt="Pipeline Economia BR: Selic, IPCA e dólar do Banco Central com Python, DuckDB, dbt e Streamlit"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/Pvrochaa/gerenciador-clinbook"><img src="assets/card-clinicbook.png" width="49%" alt="ClinicBook"></a>
   <a href="https://github.com/Pvrochaa/abyss-agent"><img src="assets/card-abyss.png" width="49%" alt="Abyss Agent"></a>
   <a href="https://github.com/Pvrochaa/finpulse-dashboard"><img src="assets/card-finpulse.png" width="49%" alt="FinPulse"></a>
   <a href="#-sites-em-produção"><img src="assets/card-clientes.png" width="49%" alt="15+ sites para clientes"></a>
 </p>
+
+<details>
+<summary><b>Pipeline Economia BR</b> · detalhes técnicos · <a href="https://github.com/Pvrochaa/pipeline-economia-br">código</a></summary>
+<br>
+
+- Extrai Selic, IPCA e dólar da API do Banco Central (SGS), de 2020 até hoje, com Python.
+- Guarda os dados brutos no DuckDB e transforma com dbt em camadas (staging e marts), gerando uma tabela mensal consolidada.
+- 7 testes de qualidade de dados no dbt (valores nulos, meses repetidos ou faltando e faixas de valores plausíveis) e testes em Python com pytest.
+- Um comando só roda o pipeline inteiro; o dashboard em Streamlit mostra cards, gráficos e filtro por ano.
+
+</details>
 
 <details>
 <summary><b>ClinicBook</b> · detalhes técnicos</summary>
