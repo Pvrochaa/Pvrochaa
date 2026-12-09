@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/Pvrochaa">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=900&color=8B949E&center=true&vCenter=true&width=560&lines=Python+e+automa%C3%A7%C3%A3o;Estudando+Seguran%C3%A7a+da+Informa%C3%A7%C3%A3o;Seguran%C3%A7a+de+aplica%C3%A7%C3%B5es+web;15%2B+sites+em+produ%C3%A7%C3%A3o+%F0%9F%9B%B0%EF%B8%8F" alt="Typing SVG">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=900&color=8B949E&center=true&vCenter=true&width=560&lines=Python+e+automa%C3%A7%C3%A3o;Estudando+Seguran%C3%A7a+da+Informa%C3%A7%C3%A3o;Seguran%C3%A7a+de+aplica%C3%A7%C3%B5es+web+%F0%9F%9B%B0%EF%B8%8F" alt="Typing SVG">
   </a>
 </p>
 
@@ -23,7 +23,7 @@
   <img src="assets/about.png" align="right" width="260" alt="Forma 3D em wireframe">
 </picture>
 
-Sou o **Paulo Victor**, estudante de **Análise e Desenvolvimento de Sistemas** no Rio de Janeiro. **Python** é minha principal linguagem: faço automações, APIs e pipelines de dados com testes automatizados. Como freelancer, já coloquei **mais de 15 sites no ar para clientes reais**. Também tenho noções de Java e Spring Boot.
+Sou o **Paulo Victor**, estudante de **Análise e Desenvolvimento de Sistemas** no Rio de Janeiro. **Python** é minha principal linguagem: faço automações, APIs e pipelines de dados com testes automatizados. Também tenho noções de Java e Spring Boot.
 
 🛰️ **Nova órbita:** estou direcionando minha carreira para **Segurança da Informação**, estudando redes, Linux e segurança de aplicações web, e usando Python para automatizar tarefas e criar ferramentas de segurança.
 
@@ -160,6 +160,6 @@ Sou o **Paulo Victor**, estudante de **Análise e Desenvolvimento de Sistemas** 
 
 ## 🌎 In English
 
-Systems Analysis and Development student from Rio de Janeiro, Brazil, working mainly in **Python**: automation, APIs and data pipelines with automated tests. I've also shipped **15+ production websites** for real clients as a freelancer, and I have basic knowledge of Java and Spring Boot.
+Systems Analysis and Development student from Rio de Janeiro, Brazil, working mainly in **Python**: automation, APIs and data pipelines with automated tests. I also have basic knowledge of Java and Spring Boot.
 
 I'm now focusing my career on **Information Security (Cyber Security)**, studying networking, Linux and web application security, and using Python to automate tasks and build security tools. **Open to internship and junior roles in security, AppSec or Python development.**
